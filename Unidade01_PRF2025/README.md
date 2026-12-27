@@ -274,7 +274,7 @@ O objetivo final é utilizar essas competências de forma integrada para transfo
 # 📁 Organização do Repositório
 
 ```text
-modulo-01/
+Unidade01_PRF2025/
 │
 ├── 01_PRF2025_Analise-Exploratoria/
 │

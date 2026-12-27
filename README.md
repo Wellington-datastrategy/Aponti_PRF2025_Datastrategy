@@ -10,12 +10,12 @@ Onde, quando e em quais condições registradas os acidentes fatais aparecem em 
 
 | Pasta | Conteúdo | Ferramentas |
 |---|---|---|
-| [modulo-01](modulo-01/) | Consolidação da Unidade 01: exploração inicial em Excel e primeiras versões das etapas de SQL e Python | Excel, SQLite, Python |
-| [modulo-02](modulo-02/) | Novos indicadores, cruzamentos entre fatores, correlação de Pearson e relatório analítico | Excel, Python |
-| [modulo-03](modulo-03/) | Auditoria, indicadores, análises bivariadas, views e exportação de resultados | SQLite, DuckDB |
-| [modulo-04](modulo-04/) | Tratamento dos dados e geração das bases analítica (44 colunas) e modelável (19 colunas) | Python, Jupyter |
+| [Unidade01_PRF2025](Unidade01_PRF2025/) | Consolidação da Unidade 01: exploração inicial em Excel e primeiras versões das etapas de SQL e Python | Excel, SQLite, Python |
+| [Unidade02_PRF2025](Unidade02_PRF2025/) | Novos indicadores, cruzamentos entre fatores, correlação de Pearson e relatório analítico | Excel, Python |
+| [Unidade03_PRF2025](Unidade03_PRF2025/) | Auditoria, indicadores, análises bivariadas, views e exportação de resultados | SQLite, DuckDB |
+| [Unidade04_PRF2025](Unidade04_PRF2025/) | Tratamento dos dados e geração das bases analítica (44 colunas) e modelável (19 colunas) | Python, Jupyter |
 
-As pastas `modulo-01/03_PRF2025_SQL` e `modulo-01/04_PRF2025_Python` guardam versões anteriores. As versões mais recentes estão em `modulo-03` e `modulo-04`.
+As pastas `Unidade01_PRF2025/03_PRF2025_SQL` e `Unidade01_PRF2025/04_PRF2025_Python` guardam versões anteriores. As versões mais recentes estão em `Unidade03_PRF2025` e `Unidade04_PRF2025`.
 
 ## Base de dados
 
@@ -44,9 +44,9 @@ git clone https://github.com/Wellington-datastrategy/Aponti_PRF2025_Datastrategy
 cd Aponti_PRF2025_Datastrategy
 ```
 
-- **SQL:** abra `modulo-03/proj_prf_sql.db` no DB Browser for SQLite. As consultas das atividades 1 a 5 usam DuckDB e devem ser executadas a partir da pasta `modulo-03`.
-- **Python:** abra `modulo-04/notebooks/Modulo4_Preparacao_Dados_PRF2025.ipynb` com a pasta `notebooks` como diretório de trabalho.
-- **Gráficos do Módulo 02:** execute os scripts a partir de `modulo-02/excel`, onde está a planilha que eles leem.
+- **SQL:** abra `Unidade03_PRF2025/proj_prf_sql.db` no DB Browser for SQLite. As consultas das atividades 1 a 5 usam DuckDB e devem ser executadas a partir da pasta `Unidade03_PRF2025`.
+- **Python:** abra `Unidade04_PRF2025/notebooks/Modulo4_Preparacao_Dados_PRF2025.ipynb` com a pasta `notebooks` como diretório de trabalho.
+- **Gráficos do Módulo 02:** execute os scripts a partir de `Unidade02_PRF2025/excel`, onde está a planilha que eles leem.
 
 ## Limitações
 
