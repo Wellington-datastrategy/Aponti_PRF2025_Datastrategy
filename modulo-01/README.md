@@ -243,9 +243,6 @@ A sequência da Unidade 01 pode ser entendida como uma evolução do processo de
 01 — Excel
 Explorar e visualizar
         ↓
-02 — SQL básico
-Aprender a consultar e manipular dados
-        ↓
 03 — SQL + PRF
 Investigar dados reais e produzir indicadores
         ↓
@@ -277,11 +274,9 @@ O objetivo final é utilizar essas competências de forma integrada para transfo
 # 📁 Organização do Repositório
 
 ```text
-Unidade-01-Aponty_PRF2025/
+modulo-01/
 │
 ├── 01_PRF2025_Analise-Exploratoria/
-│
-├── 02_Escola-Tech_SQL/
 │
 ├── 03_PRF2025_SQL/
 │
@@ -321,4 +316,4 @@ Turma: **03/2026**
 
 ## 📌 Finalidade do Repositório
 
-Este repositório consolida as quatro atividades desenvolvidas durante a **Unidade 01 — Aponty PRF2025**, reunindo os materiais produzidos ao longo da sequência de aprendizagem para acompanhamento e avaliação acadêmica.
+Este repositório consolida as três atividades desenvolvidas durante a **Unidade 01 — Aponty PRF2025**, reunindo os materiais produzidos ao longo da sequência de aprendizagem para acompanhamento e avaliação acadêmica.
